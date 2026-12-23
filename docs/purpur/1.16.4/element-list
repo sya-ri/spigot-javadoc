@@ -1,0 +1,6 @@
+net.pl3x.purpur.event
+net.pl3x.purpur.event.block
+net.pl3x.purpur.event.entity
+net.pl3x.purpur.event.inventory
+net.pl3x.purpur.event.player
+net.pl3x.purpur.event.world

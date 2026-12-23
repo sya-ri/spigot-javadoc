@@ -1,0 +1,1 @@
+tagSearchIndex = [{"l":"Constant Field Values","h":"","k":"18","u":"constant-values.html"},{"l":"Example usage","h":"interface io.papermc.paper.persistence.PersistentDataKey","k":"16","u":"io/papermc/paper/persistence/PersistentDataKey.html#example-usage-heading"},{"l":"Serialized Form","h":"","k":"18","u":"serialized-form.html"}];updateSearchResults();

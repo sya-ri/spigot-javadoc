@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"net.pl3x.purpur.event.block","l":"BlockTickEvent"},{"p":"net.pl3x.purpur.event","l":"ExecuteCommandEvent"},{"p":"net.pl3x.purpur.event.block","l":"FluidTickEvent"},{"p":"net.pl3x.purpur.event","l":"PlayerFeedAnimalEvent"}];updateSearchResults();
